@@ -1,1 +1,1 @@
-Exercises for group 300926.
+#Exercises for group 300926.
