@@ -1,0 +1,15 @@
+* {
+    box-sizing:border-box;
+}
+
+ body {
+    margin: 0;
+    padding: 0 16px;
+    font-family: 'Plus Jakarta Sans', 'san-serif';
+ }
+
+:root{
+    --golden-color: #785A00;
+    --dark-color: #00030F;
+    --grey-color: #45474D;
+}
